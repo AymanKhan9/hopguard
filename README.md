@@ -33,13 +33,24 @@ Two enforcement modes, same verification:
 
 ## Install
 
+> **Not yet on PyPI.** For now, install from source (the repo is public):
+
+```bash
+pip install "git+https://github.com/AymanKhan9/hopguard.git"
+# with extras (real MCP/A2A wire tests, attack corpus):
+pip install "hopguard[integration] @ git+https://github.com/AymanKhan9/hopguard.git"
+pip install "hopguard[corpus] @ git+https://github.com/AymanKhan9/hopguard.git"
+```
+
+Once published to PyPI, this becomes:
+
 ```bash
 pip install hopguard                 # core library  (import warden)
 pip install "hopguard[integration]"  # + real MCP/A2A wire tests & Tier-3 LLM demo
 pip install "hopguard[corpus]"       # + AutoGen/CrewAI/LangGraph attack corpus
 ```
 
-> **Note:** the PyPI package is `hopguard`; the Python import is `warden` (like `beautifulsoup4` → `bs4`). Renaming the import to match is a tracked pre-1.0 item.
+> **Note:** the PyPI package will be `hopguard`; the Python import is `warden` (like `beautifulsoup4` → `bs4`). Renaming the import to match is a tracked pre-1.0 item.
 
 ## Quickstart (sidecar mode)
 
