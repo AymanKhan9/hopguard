@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a security vulnerability (private)
+    url: https://github.com/AymanKhan9/hopguard/security/advisories/new
+    about: >-
+      Do NOT open a public issue for a vulnerability (token forgery, chain
+      splice/truncate, scope-widening, replay/PoP bypass, etc.). Report it
+      privately here or by email — see SECURITY.md.
+  - name: 💬 Questions & ideas
+    url: https://github.com/AymanKhan9/hopguard/discussions
+    about: For usage questions and open-ended design discussion, use Discussions.

@@ -1,0 +1,10 @@
+{
+  "_comment": "Committed byte-exact deterministic-CBOR conformance vectors (spec 1.6). test_codec_conformance.py re-encodes the fixed structures defined there and asserts the output equals these exact hex strings. If cbor2 (or its canonical mode) ever changes its encoding, this test must fail loudly.",
+  "empty_list": "80",
+  "empty_map": "a0",
+  "map_key_order": "a40061610161620361630701",
+  "block_map": "a80001014e726f6f742d617574686f72697479025820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f038282008264726561646e726566756e645f7061796d656e74820504041a6553f100051a6553ff100650aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0701",
+  "token": "830181825872a80001014e726f6f742d617574686f72697479025820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f038282008264726561646e726566756e645f7061796d656e74820504041a6553f100051a6553ff100650aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa07015840eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee40",
+  "ints": "8d000117181818ff19010019ffff1a000100001affffffff1b000000010000000020373818",
+  "caveats": "8782008261616162820182686f72646572732f2a6a696e766f696365732f2a82026974656e616e742d3432830363555344191388830464726f77731864820504830666726567696f6e82627573626575"
+}

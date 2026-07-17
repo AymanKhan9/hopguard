@@ -1,0 +1,26 @@
+# Secrets — never commit real API keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.mypy_cache/
+
+# graphify knowledge-graph output (regenerable)
+graphify-out/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
