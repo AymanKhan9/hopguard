@@ -20,6 +20,9 @@ venv/
 # graphify knowledge-graph output (regenerable)
 graphify-out/
 
+# Claude Code — personal/local overrides (shared .claude/settings.json is kept)
+.claude/settings.local.json
+
 # OS / editor
 .DS_Store
 .idea/

@@ -18,6 +18,8 @@ hopguard attaches a signed **Delegation Token (DT)** to the task. Any receiving 
 
 ## How it works
 
+> **📊 [Interactive visual explainer →](https://claude.ai/code/artifact/6361192d-8169-4dce-ab6b-c7bcf4118d1b)** — the full architecture, the anatomy of a token, the six-gate verifier, and the ALLOW/DENY scenarios (including a real LLM being blocked), all diagrammed. The best place to start if you want to *see* how it fits together.
+
 A DT is an append-only chain of Ed25519-signed **blocks**, one per delegation hop, anchored to registered agent identity keys. Each block commits the verifying key and the previous block's signature (Biscuit-v2-style transcript binding), so a downstream verifier needs **only the root public key** to check the whole history offline.
 
 - **Attenuation is structural, not conventional.** Each block carries *caveats* (action allowlist, resource/tenant scope, monetary/quantity ceilings, TTL, max re-delegation depth). The verifier evaluates the **meet** (intersection / minimum) of every block's caveats — so a re-delegating hop can only ever *narrow* scope, never widen it. Appending is a monotone lattice operation.
